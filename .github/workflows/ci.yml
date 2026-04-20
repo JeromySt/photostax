@@ -64,7 +64,7 @@ jobs:
         components: llvm-tools-preview
 
     - name: Install cargo-llvm-cov
-      uses: taiki-e/install-action@f8322bb8433a470894cb027c3fe836505d0fa98b # cargo-llvm-cov
+      uses: taiki-e/install-action@d00ace608458dd812d9977f45d6c2dc9cc69d66d # cargo-llvm-cov
       with:
         tool: cargo-llvm-cov
 
